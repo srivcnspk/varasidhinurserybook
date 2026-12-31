@@ -3,7 +3,7 @@
 window.NURSERIES = [
   {
     name: "SRI VARASIDHI VINAYAKA EUCALYPTUS CLONES",
-    url:  "",   // Project URL, like https://abcdxyz.supabase.co
-    key:  ""    // Publishable key (or anon key). Never paste the secret key here.
+    url:  "https://wfremwkyzjpmiydvnwza.supabase.co/rest/v1/",   // Project URL, like https://abcdxyz.supabase.co
+    key:  "sb_publishable_-Tl8HyVTz9qIecNmtBA7NA_9QvHiDf9"    // Publishable key (or anon key). Never paste the secret key here.
   },
 ];
